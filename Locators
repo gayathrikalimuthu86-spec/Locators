@@ -1,0 +1,51 @@
+1.  What are locators? Explain the Importance of locators.
+    The primary usage of a locator is to locate a web element on the web page. The locators can then be used in Selenium WebDrivertest scripts to interact with 
+the web element and perform different actions such as clicking, entering keys, opening a dropdown, ticking a checkbox.
+   Types of Locators:
+1. ID – Locates element by unique ID.
+2. Name – Locates element by the 'name' attribute.
+3. Class Name – Locates by class name.
+4. Tag Name – Locates elements by HTML tag.
+5. Link Text – Locates links by exact visible text.
+6. Partial Link Text – Locates links by partial match.
+7. CSS Selector – Locates elements using CSS rules.
+8. XPath – Locates elements by XML path.
+
+Importance of Locators:
+- Helps in accurately identifying web elements.
+- Crucial for automating interactions in test scripts.
+- Efficient locators lead to stable and reliable test cases.
+- Poor locator strategy can result in flaky or failed tests.
+
+2.  Explain about types of xpath with examples.
+    1. Absolute XPath
+- Starts from the root (html) and goes through each node step by step.
+- Begins with a single forward slash /.
+Example:
+xpath
+/html/body/div[1]/form/input[1]
+Drawback: If the structure changes, this path breaks easily.
+
+    2. Relative XPath
+- Starts from any node in the DOM using //.
+- More flexible and commonly used.
+Example:
+xpath
+//input[@id='username']
+3. Create an xpath and cssselector for the following elements: 
+html
+<div class="textbox div" placeholder="user" id="div" name="div">
+==>XPath:
+//div[@placeholder='user']
+==>CSS Selector:
+div[placeholder='user']
+
+html
+<div class="textbox div" placeholder="name" id="div" name="div">
+==>XPath:
+//div[@placeholder='name']
+==>CSS Selector:
+div[placeholder='name']
+
+
+
